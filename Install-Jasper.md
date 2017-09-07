@@ -152,9 +152,8 @@ sudo apt-get update
 sudo apt-get install build-essential zlib1g-dev flex libasound2-dev libesd0-dev libsndfile1-dev
 ```
 
-Download http://sourceforge.jp/projects/julius/downloads/60273/julius-4.3.1.tar.gz
-
 ```
+wget http://sourceforge.jp/projects/julius/downloads/60273/julius-4.3.1.tar.gz
 tar -xvf julius-4.3.1.tar.gz
 ```
 
