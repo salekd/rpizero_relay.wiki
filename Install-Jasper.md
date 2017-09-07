@@ -68,10 +68,11 @@ sudo apt-get install subversion autoconf libtool automake gfortran g++ --yes
 svn co https://svn.code.sf.net/p/cmusphinx/code/trunk/cmuclmtk/
 ```
 
+```
 cd cmuclmtk/
 ./autogen.sh && make && sudo make install
 cd ..
-
+```
 
 
 ***
@@ -101,10 +102,10 @@ cd ..
 ```
 cd m2m-aligner-1.2/
 sudo make
+cd ..
 ```
 
 ```
-cd ..
 cd mitlm-0.4.1/
 sudo ./configure
 sudo make install
