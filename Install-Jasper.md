@@ -133,6 +133,10 @@ tar -xvf g014b2b.tgz
 ```
 
 ```
+sudo apt-get -t experimental install libfst-tools
+```
+
+```
 cd g014b2b/
 ./compile-fst.sh
 cd ..
