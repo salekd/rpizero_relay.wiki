@@ -138,10 +138,6 @@ cd g014b2b/
 cd ..
 ```
 
-```
-mv ~/g014b2b ~/phonetisaurus
-```
-
 
 
 ***
