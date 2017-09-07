@@ -9,7 +9,7 @@ sudo apt-get update
 sudo apt-get -f upgrade
 ```
 
-Run the installation script:
+Run the installation script mentioned in the Cayenne web page (you will get a different script name):
 
 ```
 wget https://cayenne.mydevices.com/dl/rpi_840ukp8a2s.sh
