@@ -26,6 +26,8 @@ sudo rm /var/swap.img
 ***
 ### Install Jasper client
 
+The instructions below are based on the documentation here: http://jasperproject.github.io/documentation/installation/
+
 Add the following lines to .bashrc
 
 ```
