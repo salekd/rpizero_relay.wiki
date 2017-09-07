@@ -1,7 +1,5 @@
 ### Configure audio
 
-The instructions below are based on the documentation here: http://jasperproject.github.io/documentation/installation/
-
 ```
 sudo apt-get install git-core python-dev bison libasound2-dev libportaudio-dev python-pyaudio
 ```
