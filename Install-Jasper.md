@@ -164,3 +164,13 @@ cd ~/julius-4.3.1
 make
 sudo make install
 ```
+
+Download an acoustic model and a lexicon.
+
+```
+wget http://www.repository.voxforge1.org/downloads/SpeechCorpus/Trunk/Lexicon/VoxForge.tgz
+wget http://www.repository.voxforge1.org/downloads/Main/Tags/Releases/0_1alpha-build541/Julius_AcousticModels_16kHz-16bit_MFCC_O_D_\(0_1alpha-build541\).tgz
+
+tar -xvf Julius_AcousticModels_16kHz-16bit_MFCC_O_D_\(0_1alpha-build541\).tgz
+tar -xvf VoxForge.tgz
+```
