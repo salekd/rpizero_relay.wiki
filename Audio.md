@@ -14,3 +14,9 @@ options snd_bcm2835 index=1
 # Make sure the sound cards are ordered the correct way in ALSA
 options snd slots=snd_usb_audio,snd_bcm2835
 ```
+
+Restart and test that it the microphone works.
+
+```
+arecord temp.wav
+```
