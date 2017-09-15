@@ -174,3 +174,12 @@ wget http://www.repository.voxforge1.org/downloads/Main/Tags/Releases/0_1alpha-b
 tar -xvf Julius_AcousticModels_16kHz-16bit_MFCC_O_D_\(0_1alpha-build541\).tgz
 tar -xvf VoxForge.tgz
 ```
+
+
+
+***
+### Install Dependencies for eSpeak TTS engine
+
+```
+sudo apt-get install espeak
+```
