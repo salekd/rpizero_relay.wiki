@@ -1,4 +1,4 @@
-*Jasper* is an open source platform for developing always-on, voice-controlled applications.
+**Jasper** is an open source platform for developing always-on, voice-controlled applications.
 
 http://jasperproject.github.io/
 
@@ -13,13 +13,13 @@ Jasper is designed specifically for the Raspberry Pi Model B and requires an ext
 ***
 ### Increase swap memory
 
-Raspberry Pi Zero has insufficient memory for the software installation. As advised in https://github.com/jasperproject/jasper-client/issues/193 the swap memory size can be increased in ```/etc/dphys-swapfile```
+Raspberry Pi Zero has insufficient memory for the software installation. As advised in https://github.com/jasperproject/jasper-client/issues/193 the swap memory size can be increased in `/etc/dphys-swapfile`
 
 ```
 CONF_SWAPSIZE=2048
 ```
 
-Make sure there is enough space for this available in ```/var```
+Make sure there is enough space for this available in `/var`
 
 ```
 free -h
@@ -67,7 +67,7 @@ sudo pip install -r jasper-client/client/requirements.txt
 ***
 ### Install Pocketsphinx
 
-*Pocketsphinx* is a open-source speech decoder that can perform recognition offline, i.e. you do not need an active internet connection to use it. It is the right thing to use if you are cautious with your personal data.
+**Pocketsphinx** is a open-source speech decoder that can perform recognition offline, i.e. you do not need an active internet connection to use it. It is the right thing to use if you are cautious with your personal data.
 
 For more information on how the speech recognition works checkout this wiki
 https://github.com/cmusphinx/pocketsphinx/wiki/Speech-recognition-basics
