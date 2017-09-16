@@ -189,3 +189,10 @@ It can be installed in the following way:
 ```
 sudo apt-get install espeak
 ```
+
+
+
+###
+*** SD card back-up
+
+After spending so much time installing the software, it is worth creating a back-up. Instructions are given e.g. here https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card
