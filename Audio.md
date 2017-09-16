@@ -1,10 +1,12 @@
 ### Configure audio
 
+The following packages should be installed to support audio.
+
 ```
-sudo apt-get install git-core python-dev bison libasound2-dev libportaudio-dev python-pyaudio
+sudo apt-get install libasound2-dev libportaudio-dev python-pyaudio
 ```
 
-Create file /lib/modprobe.d/jasper.conf
+Create ALSA configuration file '''/lib/modprobe.d/jasper.conf''' to support USB microphone.
 
 ```
 # Load USB audio before the internal soundcard
