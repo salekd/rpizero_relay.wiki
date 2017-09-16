@@ -5,7 +5,7 @@ http://jasperproject.github.io/
 Jasper is designed specifically for the Raspberry Pi Model B and requires an external USB microphone. The installation instructions below are based on the official installation guide. Let me make a few comments at the beginning:
 * I installed the software on Raspberry Pi Zero.
 * Instead of using an external USB stick as a swap memory, I reserved a space on the SD card for this.
-* *You will need a lot of time. It took about two days to compile everything.*
+* **You will need a lot of time. It took about two days to compile everything.**
 * There are other possibilities for installing Jasper, e.g. using the installation script mentioned here may be more convenient. https://howchoo.com/g/yti5mmq0ntu/add-voice-controls-to-your-raspberry-pi-using-jasper
 
 
@@ -67,10 +67,13 @@ sudo pip install -r jasper-client/client/requirements.txt
 ***
 ### Install Pocketsphinx
 
-**Pocketsphinx** is a open-source speech decoder that can perform recognition offline, i.e. you do not need an active internet connection to use it. It is the right thing to use if you are cautious with your personal data.
+**Pocketsphinx** is a open-source speech decoder by CMUSphinx https://cmusphinx.github.io/wiki/about/
 
-For more information on how the speech recognition works checkout this wiki
-https://github.com/cmusphinx/pocketsphinx/wiki/Speech-recognition-basics
+It can perform recognition offline, i.e. you do not need an active internet connection to use it. It is the right thing to use if you are cautious with your personal data.
+
+For more information on how the speech recognition works checkout these pages:
+* https://cmusphinx.github.io/
+* https://github.com/cmusphinx/pocketsphinx/wiki/Speech-recognition-basics
 
 Pocketsphinx can be installed in the following way:
 
@@ -79,10 +82,16 @@ sudo apt-get update
 sudo apt-get install pocketsphinx python-pocketsphinx
 ```
 
+According to the official installation documentation, the following additional software packages are needed in order to use Pocketsphinx:
+* CMUCLMTK https://cmusphinx.github.io/wiki/cmuclmtkdevelopment/
+* MIT Language Modeling Toolkit https://github.com/mitlm/mitlm
+* m2m-aligner https://github.com/letter-to-phoneme/m2m-aligner
+* OpenFST http://www.openfst.org/twiki/bin/view/FST/WebHome
+* Phonetisaurus https://github.com/AdolfVonKleist/Phonetisaurus
 
 
-***
-### Install CMUCLMTK
+
+**Install CMUCLMTK:**
 
 ```
 sudo apt-get install subversion autoconf libtool automake gfortran g++ bison --yes
@@ -99,8 +108,7 @@ cd ..
 ```
 
 
-***
-### Install Phonetisaurus, m2m-aligner and MITLM:
+**Install Phonetisaurus, m2m-aligner and MITLM:**
 
 ```
 wget http://distfiles.macports.org/openfst/openfst-1.3.4.tar.gz
@@ -149,8 +157,7 @@ sudo cp ~/is2013-conversion/bin/phonetisaurus-g2p /usr/local/bin/phonetisaurus-g
 
 
 
-***
-### Build the Phonetisaurus FST model
+**Build the Phonetisaurus FST model:**
 
 ```
 wget https://www.dropbox.com/s/kfht75czdwucni1/g014b2b.tgz
