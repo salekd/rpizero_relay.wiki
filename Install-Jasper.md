@@ -179,8 +179,10 @@ cd ..
 ***
 ### Install Dependencies for eSpeak TTS engine
 
-**eSpeak** is a compact open-source speech synthesizer for many platforms. Speech synthesis is done offline.
+**eSpeak** is a compact open-source speech synthesizer for many platforms
 http://espeak.sourceforge.net/
+
+Speech synthesis is done offline.
 
 It can be installed in the following way:
 
