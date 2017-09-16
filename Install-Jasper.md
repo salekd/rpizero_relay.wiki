@@ -177,39 +177,12 @@ cd ..
 
 
 ***
-### Install dependencies for Julius STT engine
-
-```
-sudo apt-get update
-sudo apt-get install build-essential zlib1g-dev flex libasound2-dev libesd0-dev libsndfile1-dev
-```
-
-```
-wget http://sourceforge.jp/projects/julius/downloads/60273/julius-4.3.1.tar.gz
-tar -xvf julius-4.3.1.tar.gz
-```
-
-```
-cd ~/julius-4.3.1
-./configure --enable-words-int
-make
-sudo make install
-```
-
-Download an acoustic model and a lexicon.
-
-```
-wget http://www.repository.voxforge1.org/downloads/SpeechCorpus/Trunk/Lexicon/VoxForge.tgz
-wget http://www.repository.voxforge1.org/downloads/Main/Tags/Releases/0_1alpha-build541/Julius_AcousticModels_16kHz-16bit_MFCC_O_D_\(0_1alpha-build541\).tgz
-
-tar -xvf Julius_AcousticModels_16kHz-16bit_MFCC_O_D_\(0_1alpha-build541\).tgz
-tar -xvf VoxForge.tgz
-```
-
-
-
-***
 ### Install Dependencies for eSpeak TTS engine
+
+**eSpeak** is a compact open-source speech synthesizer for many platforms. Speech synthesis is done offline.
+http://espeak.sourceforge.net/
+
+It can be installed in the following way:
 
 ```
 sudo apt-get install espeak
