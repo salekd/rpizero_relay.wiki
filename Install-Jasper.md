@@ -1,10 +1,25 @@
+*Jasper* is an open source platform for developing always-on, voice-controlled applications.
+
+http://jasperproject.github.io/
+
+Jasper is designed specifically for the Raspberry Pi Model B and requires an external USB microphone. The installation instructions below are based on the official installation guide. Let me make a few comments at the beginning:
+* I installed the software on Raspberry Pi Zero.
+* Instead of using an external USB stick as a swap memory, I reserved a space on the SD card for this.
+* *You will need a lot of time. It took about two days to compile everything.*
+* There are other possibilities for installing Jasper, e.g. using the installation script mentioned here may be more convenient. https://howchoo.com/g/yti5mmq0ntu/add-voice-controls-to-your-raspberry-pi-using-jasper
+
+
+
+***
 ### Increase swap memory
 
-Increase the swap memory size in /etc/dphys-swapfile
+Raspberry Pi Zero has insufficient memory for the software installation. As advised in https://github.com/jasperproject/jasper-client/issues/193 the swap memory size can be increased in ```/etc/dphys-swapfile```
 
 ```
 CONF_SWAPSIZE=2048
 ```
+
+Make sure there is enough space for this available in ```/var```
 
 ```
 free -h
@@ -26,14 +41,16 @@ sudo rm /var/swap.img
 ***
 ### Install Jasper client
 
-The instructions below are based on the documentation here: http://jasperproject.github.io/documentation/installation/
+The instructions below are based on the official documentation here: http://jasperproject.github.io/documentation/installation/
 
-Add the following lines to .bashrc
+Add the following lines to ```.bashrc```
 
 ```
 export LD_LIBRARY_PATH="/usr/local/lib"
 export PATH=$PATH:/usr/local/lib/
 ```
+
+Obtain the Jasper client code from git and install Python libraries.
 
 ```
 sudo apt-get install python-pip python-dev
@@ -50,6 +67,13 @@ sudo pip install -r jasper-client/client/requirements.txt
 ***
 ### Install Pocketsphinx
 
+*Pocketsphinx* is a open-source speech decoder that can perform recognition offline, i.e. you do not need an active internet connection to use it. It is the right thing to use if you are cautious with your personal data.
+
+For more information on how the speech recognition works checkout this wiki
+https://github.com/cmusphinx/pocketsphinx/wiki/Speech-recognition-basics
+
+Pocketsphinx can be installed in the following way:
+
 ```
 sudo apt-get update
 sudo apt-get install pocketsphinx python-pocketsphinx
@@ -61,7 +85,7 @@ sudo apt-get install pocketsphinx python-pocketsphinx
 ### Install CMUCLMTK
 
 ```
-sudo apt-get install subversion autoconf libtool automake gfortran g++ --yes
+sudo apt-get install subversion autoconf libtool automake gfortran g++ bison --yes
 ```
 
 ```
