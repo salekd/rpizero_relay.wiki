@@ -1,6 +1,10 @@
+There are many options to add speech recognition to your Raspberry Pi project. The list below represents a few options that I found using API's requiring an internet connection.
+
 * **Snowboy**, a hotword detection engine https://snowboy.kitt.ai/
 * **Alexa Voice Service** by Amazon https://github.com/alexa/alexa-avs-sample-app
 * **AlexaPi** https://github.com/alexa-pi/AlexaPi
+
+From privacy concerns, I prefer solutions that run on a Raspberry Pi directly. I tried using **Jasper**, a modular open source platform that I did not find optimal for this project, and **Judy** which I prefer for its simplicity.
 
 
 
@@ -21,7 +25,7 @@ I used Jasper in the following way:
 * You will likely get frequent errors like this: `IOError: [Errno Input overflowed] -9981`. The easiest way to solve this is to try-except blocks everywhere around `data = stream.read(CHUNK)` in `client/mic.py`
 * Start listening: `python jasper.py --debug`
 
-_**In the end, I do not think Jasper is the right choice for this project. There is simply no need for the flexibility that Jasper offers. Before finding an optimal configuration and modifying its code further in order to get satisfactory results, I moved to a simpler solution using Judy.**_
+**In the end, I do not think Jasper is the right choice for this project. There is simply no need for the flexibility that Jasper offers. Before finding an optimal configuration and modifying its code further in order to get satisfactory results, I moved to a simpler solution using Judy.**
 
 
 
