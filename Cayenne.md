@@ -45,7 +45,7 @@ In the dashboard click on Add new... &rightarrow; Device/Widget &rightarrow; Rel
 * Connectivity: Integrated GPIO
 * Channel: number of the GPIO pin where the relay is connected
 
-As of September 2017 WebIOPi, a component of the Cayenne Pi software, is not yet compatible with the 4.9 Linux Kernel. This means that you will not get the functionality to control GPIO pins remotely. This can be solved ither by downgrading to the older 4.4 version kernel, or by installing the following beta software update as explained here
+As of September 2017, WebIOPi, a component of the Cayenne Pi software, is not yet compatible with the 4.9 Linux Kernel. This means that you will not get the functionality to control GPIO pins remotely. This can be solved ither by downgrading to the older 4.4 version kernel, or by installing the following beta software update as explained here
 http://community.mydevices.com/t/gpio-dashboard/2619/10
 
 ```
