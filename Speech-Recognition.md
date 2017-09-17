@@ -14,9 +14,22 @@ http://jasperproject.github.io/
 ***
 ### Judy
 
+**Judy** is a simplified sister of Jasper, with a focus on education.
+
 https://github.com/nickoala/judy
 
-This repository comes with a default lexical and language modelling files that are not suitable for a home automation project. The website below can be used to generate such files directly tailored to your project.
+Unlike Jasper, Judy does not try to be cross-platform, does not allow you to pick your favourite speech-to-text engine or text-to-speech engine, does not come with an API for pluggable modules. Judy tries to keep things simple, lets you experience the joy of voice control with as little hassle as possible.
+
+Judy uses Pocketsphinx as the Speech-to-Text engine and Pico as the Text-to-Speech engine.
+
+Judy requires Pocketsphinx to be installed and can be obtained with pip.
+
+```
+sudo apt-get install pocketsphinx
+sudo pip install jasper-judy
+``` 
+
+The git repository mentioned above comes with a lexical and language modelling files that are not suitable for a home automation project. The website below can be used to generate such files directly tailored to your project.
 
 http://www.speech.cs.cmu.edu/tools/lmtool-new.html
 
@@ -30,3 +43,4 @@ off
 ```
 
 and got these corresponding lexical and language modelling files:
+https://github.com/salekd/rpizero_relay/blob/master/TAR7369.tgz
