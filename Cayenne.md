@@ -45,3 +45,10 @@ In the dashboard click on Add new... &rightarrow; Device/Widget &rightarrow; Rel
 * Connectivity: Integrated GPIO
 * Channel: number of the GPIO pin where the relay is connected
 
+
+http://community.mydevices.com/t/gpio-dashboard/2619/10
+
+```
+wget http://updates.mydevices.com/raspberry/rpi_testing.sh
+sudo bash rpi_testing.sh -update
+```
