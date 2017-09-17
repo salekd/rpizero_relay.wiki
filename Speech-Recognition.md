@@ -7,6 +7,8 @@
 ***
 ### Jasper
 
+***Jasper*** is an open source platform for developing always-on, voice-controlled applications.
+
 http://jasperproject.github.io/
 
 
@@ -20,7 +22,7 @@ https://github.com/nickoala/judy
 
 Unlike Jasper, Judy does not try to be cross-platform, does not allow you to pick your favourite speech-to-text engine or text-to-speech engine, does not come with an API for pluggable modules. Judy tries to keep things simple, lets you experience the joy of voice control with as little hassle as possible.
 
-Judy uses Pocketsphinx as the Speech-to-Text engine and Pico as the Text-to-Speech engine.
+Judy uses Pocketsphinx as the speech-to-text engine and Pico as the text-to-speech engine.
 
 Judy requires Pocketsphinx to be installed and can be obtained with pip.
 
@@ -33,7 +35,7 @@ The git repository mentioned above comes with a lexical and language modelling f
 
 http://www.speech.cs.cmu.edu/tools/lmtool-new.html
 
-I uploaded a text file containing the following words
+I uploaded a text file containing the following words:
 
 ```
 Judy
@@ -44,3 +46,9 @@ off
 
 and got these corresponding lexical and language modelling files:
 https://github.com/salekd/rpizero_relay/blob/master/TAR7369.tgz
+
+Extract the files into your working directory and let Judy listen to what you say. Remember, you have to call "Judy" to get her attention. After that try saying "light on" or "light off".
+
+```
+python judy_light.py
+```
