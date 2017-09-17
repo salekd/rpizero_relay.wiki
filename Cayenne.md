@@ -21,6 +21,11 @@ wget https://cayenne.mydevices.com/dl/rpi_840ukp8a2s.sh
 sudo bash rpi_840ukp8a2s.sh -v
 ```
 
+
+
+***
+### WebIOPi
+
 **WebIOPi** is part of the installation, you should see the lines below.
 WebIOPi is a Raspberry Pi IoT toolkit to control, debug, and use your Raspberry Pi's GPIO pins remotely.
 http://webiopi.trouch.com/
@@ -35,16 +40,6 @@ WebIOPi successfully installed
 * Look in /tmp/webiopi/examples for Python library usage examples
 ```
 
-
-
-***
-### Add relay switch to the dashboard
-
-In the dashboard click on Add new... &rightarrow; Device/Widget &rightarrow; Relay Switch and configure it in the following way:
-* Select Device: Raspberry Pi
-* Connectivity: Integrated GPIO
-* Channel: number of the GPIO pin where the relay is connected
-
 As of September 2017, WebIOPi, a component of the Cayenne Pi software, is not yet compatible with the 4.9 Linux Kernel. This means that you will not get the functionality to control GPIO pins remotely. This can be solved ither by downgrading to the older 4.4 version kernel, or by installing the following beta software update as explained here
 http://community.mydevices.com/t/gpio-dashboard/2619/10
 
@@ -58,3 +53,17 @@ Run the script again with the invite code you obtained when adding a new Raspber
 ```
 sudo bash rpi_testing.sh -code 840ukp8a2s
 ```
+
+You should be able to control your relay through the GPIO panel in the Cayenne dashboard now.
+
+
+
+***
+### Add relay switch to the dashboard
+
+In the dashboard click on Add new... &rightarrow; Device/Widget &rightarrow; Relay Switch and configure it in the following way:
+* Select Device: Raspberry Pi
+* Connectivity: Integrated GPIO
+* Channel: number of the GPIO pin where the relay is connected
+
+You should be able to control your relay through the new button in the overview panel in the Cayenne dashboard now.
