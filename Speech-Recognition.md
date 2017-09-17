@@ -21,7 +21,7 @@ I used Jasper in the following way:
 * You will likely get frequent errors like this: `IOError: [Errno Input overflowed] -9981`. The easiest way to solve this is to try-except blocks everywhere around `data = stream.read(CHUNK)` in `client/mic.py`
 * Start listening: `python jasper.py --debug`
 
-_In the end, I do not think Jasper is the right choice for this project. There is simply no need for the flexibility that Jasper offers. Before finding an optimal configuration and modifying its code further in order to get satisfactory results, I moved to a simpler solution using Judy._
+_**In the end, I do not think Jasper is the right choice for this project. There is simply no need for the flexibility that Jasper offers. Before finding an optimal configuration and modifying its code further in order to get satisfactory results, I moved to a simpler solution using Judy.**_
 
 
 
