@@ -1,15 +1,27 @@
-* Snowboy, a hotword detection engine https://snowboy.kitt.ai/
-* Alexa Voice Service by Amazon https://github.com/alexa/alexa-avs-sample-app
-* AlexaPi https://github.com/alexa-pi/AlexaPi
+* **Snowboy**, a hotword detection engine https://snowboy.kitt.ai/
+* **Alexa Voice Service** by Amazon https://github.com/alexa/alexa-avs-sample-app
+* **AlexaPi** https://github.com/alexa-pi/AlexaPi
 
 
 
 ***
 ### Jasper
 
-***Jasper*** is an open source platform for developing always-on, voice-controlled applications.
+**Jasper** is an open source platform for developing always-on, voice-controlled applications.
 
 http://jasperproject.github.io/
+
+Jasper is modular and supports a wide range of speech-to-text and text-to-speech engines.
+
+The installation of Jasper requires a lot of time and it is described in a separate wiki here:
+https://github.com/salekd/rpizero_relay/wiki/Install-Jasper
+
+I used Jasper in the following way:
+* Copy `Light.py` into the `client/modules/` directory in jasper-client.
+* You will likely get frequent errors like this: `IOError: [Errno Input overflowed] -9981`. The easiest way to solve this is to try-except blocks everywhere around `data = stream.read(CHUNK)` in `client/mic.py`
+* Start listening: `python jasper.py --debug`
+
+In the end, I do not think Jasper is the right choice for this project. There is simply no need for the flexibility that Jasper offers.
 
 
 
@@ -47,7 +59,7 @@ off
 and got these corresponding lexical and language modelling files:
 https://github.com/salekd/rpizero_relay/blob/master/TAR7369.tgz
 
-Extract the files into your working directory and let Judy listen to what you say. Remember, you have to call "Judy" to get her attention. After that try saying "light on" or "light off".
+Extract the files into your working directory and let Judy listen to what you say. Remember, you have to call "Judy" to get her attention. After that try saying "light on" or "light off", it works well!
 
 ```
 python judy_light.py
