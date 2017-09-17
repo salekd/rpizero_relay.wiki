@@ -5,7 +5,7 @@ I connected a 5V 2-channel relay switch to Raspberry Pi in the following way:
 * pin 6 (GND) to GND
 * pin 12 (GPIO 18) to IN1
 
-
+![](https://github.com/salekd/rpizero_relay/blob/master/relay.JPG)
 
 
 ***
