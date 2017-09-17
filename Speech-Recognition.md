@@ -74,3 +74,9 @@ You can also run this automatically on startup. Add the following line in `/etc/
 ```
 python /home/pi/rpizero_relay/judy_light.py &
 ```
+
+The standard output can be viewed like this, where pid corresponds to the pocketsphinx_continuous process:
+
+```
+tail -f /proc/<pid>/fd/1
+```
