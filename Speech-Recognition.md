@@ -38,9 +38,9 @@ https://github.com/nickoala/judy
 
 Unlike Jasper, Judy does not try to be cross-platform, does not allow you to pick your favourite speech-to-text engine or text-to-speech engine, does not come with an API for pluggable modules. Judy tries to keep things simple, lets you experience the joy of voice control with as little hassle as possible.
 
-Judy uses Pocketsphinx as the speech-to-text engine and Pico as the text-to-speech engine.
+Judy uses PocketSphinx as the speech-to-text engine and Pico as the text-to-speech engine.
 
-Judy requires Pocketsphinx to be installed and can be obtained with pip.
+Judy requires PocketSphinx to be installed and can be obtained with pip.
 
 ```
 sudo apt-get install pocketsphinx
