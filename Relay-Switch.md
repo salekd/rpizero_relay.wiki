@@ -31,7 +31,6 @@ The relay switch can be controlled like this:
 * turn on ```echo "1" > /sys/class/gpio/gpio18/value```
 * turn off ```echo "0" > /sys/class/gpio/gpio18/value```
 * switch ```if [ `cat /sys/class/gpio/gpio18/value` -eq "0" ]; then echo "1" > /sys/class/gpio/gpio18/value; else echo "0" > /sys/class/gpio/gpio18/value; fi```
-```
 
 Release the pin in the end:
 
