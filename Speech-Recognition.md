@@ -68,3 +68,9 @@ Extract the files into your working directory and let Judy listen to what you sa
 ```
 python judy_light.py
 ```
+
+You can also run this automatically on startup. Add the following line in `/etc/rc.local` before `exit 0`
+
+```
+python /home/pi/rpizero_relay/judy_light.py &
+```
