@@ -13,7 +13,7 @@ http://jasperproject.github.io/
 
 Jasper is modular and supports a wide range of speech-to-text and text-to-speech engines.
 
-The installation of Jasper requires a lot of time and it is described in a separate wiki here:
+The installation of Jasper requires a lot of time and I describe it in a separate wiki here:
 https://github.com/salekd/rpizero_relay/wiki/Install-Jasper
 
 I used Jasper in the following way:
