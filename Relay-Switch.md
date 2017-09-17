@@ -1,20 +1,40 @@
+### Wiring
+
 I connected a 5V 2-channel relay switch to Raspberry Pi in the following way:
 * pin 2 (5V) to VCC
 * pin 6 (GND) to GND
 * pin 12 (GPIO 18) to IN1
 
-The pins on Raspberry Pi can be controlled through command line, check out the documentation here
+
+
+
+***
+### IO pin control from the command line
+
+The pins on Raspberry Pi can be controlled through command line as explained here
 http://www.raspberry-projects.com/pi/command-line/io-pins-command-line/io-pin-control-from-the-command-line
+
+With the wiring above, GPIO 18 needs to be set for output.
 
 ```
 echo "18" > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio18/direction
 ```
 
+The current pin status can be checked like this:
+
+```
+cat /sys/class/gpio/gpio18/value
+```
+
+The relay switch can be controlled like this:
+
 ```
 echo "1" > /sys/class/gpio/gpio18/value
 echo "0" > /sys/class/gpio/gpio18/value
 ```
+
+Release the pin in the end:
 
 ```
 echo "18" > /sys/class/gpio/unexport
