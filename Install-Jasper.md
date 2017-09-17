@@ -65,9 +65,9 @@ sudo pip install -r jasper-client/client/requirements.txt
 
 
 ***
-### Install Pocketsphinx
+### Install PocketSphinx
 
-**Pocketsphinx** is a open-source speech decoder by CMUSphinx https://cmusphinx.github.io/wiki/about/
+**PocketSphinx** is an open-source speech decoder by CMUSphinx https://cmusphinx.github.io/wiki/about/
 
 It can perform recognition offline, i.e. you do not need an active internet connection to use it. It is the right thing to use if you are cautious with your personal data.
 
