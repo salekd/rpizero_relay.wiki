@@ -1,3 +1,9 @@
+I connected a 5V 2-channel relay switch to Raspberry Pi in the following way:
+* pin 2 (5V) to VCC
+* pin 6 (GND) to GND
+* pin 12 (GPIO 18) to IN1
+
+The pins on Raspberry Pi can be controlled through command line, check out the documentation here
 http://www.raspberry-projects.com/pi/command-line/io-pins-command-line/io-pin-control-from-the-command-line
 
 ```
