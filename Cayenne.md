@@ -14,14 +14,16 @@ sudo apt-get update
 sudo apt-get -f upgrade
 ```
 
-Run the installation script mentioned in the Cayenne web page (you will get a different script name):
+Run the installation script mentioned in the Cayenne web page (you will get a different script name). This will connect your Raspberry Pi to the dashboard.
 
 ```
 wget https://cayenne.mydevices.com/dl/rpi_840ukp8a2s.sh
 sudo bash rpi_840ukp8a2s.sh -v
 ```
 
-WebIOPi is part of the installation, you should see the following lines:
+**WebIOPi** is part of the installation, you should see the lines below.
+WebIOPi is a Raspberry Pi IoT toolkit to control, debug, and use your Raspberry Pi's GPIO pins remotely.
+http://webiopi.trouch.com/
 
 ```
 WebIOPi successfully installed
@@ -32,3 +34,14 @@ WebIOPi successfully installed
 
 * Look in /tmp/webiopi/examples for Python library usage examples
 ```
+
+
+
+***
+### Add relay switch to the dashboard
+
+In the dashboard click on Add new... &rightarrow; Device/Widget &rightarrow; Relay Switch and configure it in the following way:
+* Select Device: Raspberry Pi
+* Connectivity: Integrated GPIO
+* Channel: number of the GPIO pin where the relay is connected
+
