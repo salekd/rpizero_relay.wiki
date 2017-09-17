@@ -54,7 +54,8 @@ Run the script again with the invite code you obtained when adding a new Raspber
 sudo bash rpi_testing.sh -code 840ukp8a2s
 ```
 
-You should be able to control your relay through the GPIO panel in the Cayenne dashboard now.
+You should be able to control the GPIO pins through the GPIO panel in the Cayenne dashboard now.
+For example, set the mode for GPIO 18 to OUT and toggle between LOW and HIGH to control your relay switch.
 
 
 
@@ -66,4 +67,4 @@ In the dashboard click on Add new... &rightarrow; Device/Widget &rightarrow; Rel
 * Connectivity: Integrated GPIO
 * Channel: number of the GPIO pin where the relay is connected
 
-You should be able to control your relay through the new button in the overview panel in the Cayenne dashboard now.
+You should be able to control your relay switch through the new button in the overview panel in the Cayenne dashboard now.
