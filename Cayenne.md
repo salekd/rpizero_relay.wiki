@@ -1,6 +1,11 @@
-### Cayenne
+**Cayenne** is the world's first drag-and-drop IoT project builder. With Cayenne, you can take full control of your project by creating a custom dashboard with drag-and-drop widgets to vizualize, manage, and control connected devices.
 
-Add new... -> Device/Widget -> Raspberry Pi
+
+
+***
+### Add Raspberry Pi to Cayenne
+
+Go to https://cayenne.mydevices.com/cayenne/dashboard and click on Add new... &rightarrow; Device/Widget &rightarrow; Raspberry Pi
 
 Run the following commands in order to avoid the error described here http://community.mydevices.com/t/build-for-python-3-4-2-failed-n/1540
 
