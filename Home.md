@@ -1,10 +1,10 @@
 # Raspberry Pi Zero Voice Controlled Relay Switch
 
 This project demonstrates how to use Raspberry Pi Zero with a relay switch for home automation. The relay switch can be controlled remotely:
-* either through a *Cayenne* dashboard
+* either through a **Cayenne** dashboard
 * or using an external USB microphone and a speech recognition engine. The relay switch responds to saying "lights on" and "lights off".
 
-For the latter option, an open source tool *Judy* is used. Judy respects privacy and performs the speech recognition directly on Raspberry Pi without a need of an internet connection.
+For the latter option, an open source tool **Judy** is used. Judy respects privacy and performs the speech recognition directly on Raspberry Pi without a need of an internet connection.
 
 The instructions to build this project are given in the following steps:
 1. Connect the relay switch to the Raspberry Pi Zero and test it using command line
