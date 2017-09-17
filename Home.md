@@ -5,6 +5,9 @@ This project demonstrates how to use Raspberry Pi Zero with a relay switch for h
 * or using an external USB microphone and a speech recognition engine.
 For the latter option, an open source tool Judy is used. Judy respects privacy and performs the speech recognition directly on Raspberry Pi without a need of an internet connection.
 
+![](https://github.com/salekd/rpizero_relay/blob/master/light_off.JPG) ![](https://github.com/salekd/rpizero_relay/blob/master/light_on.JPG)
+
+
 The instructions to build this project are given in the following steps:
 1. Connect the relay switch to the Raspberry Pi Zero and test it using command line
 https://github.com/salekd/rpizero_relay/wiki/Relay-Switch
@@ -14,6 +17,3 @@ https://github.com/salekd/rpizero_relay/wiki/Cayenne
 https://github.com/salekd/rpizero_relay/wiki/Audio
 4. Use speech recognition to turn on/off lights
 https://github.com/salekd/rpizero_relay/wiki/Speech-Recognition
-
-<img src="https://github.com/salekd/rpizero_relay/blob/master/light_on.JPG" width="300">
-<img src="https://github.com/salekd/rpizero_relay/blob/master/light_off.JPG" width="300">
