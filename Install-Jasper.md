@@ -243,5 +243,5 @@ sudo dd if=/dev/disk3 of=~/Desktop/SDCardBackup.dmg
 Unmount the SD card:
 
 ```
-diskutil unmountDist /dev/disk3
+diskutil unmountDisk /dev/disk3
 ```
