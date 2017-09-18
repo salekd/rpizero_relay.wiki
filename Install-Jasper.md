@@ -227,3 +227,21 @@ sudo apt-get install espeak
 ### SD card back-up
 
 After spending so much time installing the software, it is worth creating a back-up. Instructions can be found here https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card
+
+On your Mac, find the location of the SD card:
+
+```
+diskutil list
+```
+
+Create a disk image:
+
+```
+sudo dd if=/dev/disk3 of=~/Desktop/SDCardBackup.dmg
+```
+
+Unmount the SD card:
+
+```
+diskutil unmountDist /dev/disk3
+```
