@@ -234,7 +234,7 @@ On your Mac, find the location of the SD card:
 diskutil list
 ```
 
-Create a disk image:
+Create a disk image (you can watch the progress with Ctrl+T):
 
 ```
 sudo dd if=/dev/disk3 of=~/Desktop/SDCardBackup.dmg
