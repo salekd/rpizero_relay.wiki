@@ -106,7 +106,7 @@ However, Raspberry Pi Zero cannot play any sound directly. I solved this by conn
 +        subprocess.call(['/usr/bin/python2.7', '/home/pi/rpizero_relay/beep.py'])
 ```
 
-and make sure the local copy of Judy is known in `/etc/rc.local`
+Make sure the local copy of Judy is known in `/etc/rc.local`
 
 ```
 export PYTHONPATH=/home/pi/judy
