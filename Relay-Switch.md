@@ -37,3 +37,10 @@ Release the pin in the end:
 ```
 echo "18" > /sys/class/gpio/unexport
 ```
+
+
+***
+### Controlling the relay switch with a button
+
+https://sourceforge.net/p/raspberry-gpio-python/wiki/Inputs/
+https://stackoverflow.com/questions/18157130/efficiency-of-infinite-loop-to-service-gpio
