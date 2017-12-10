@@ -44,3 +44,9 @@ echo "18" > /sys/class/gpio/unexport
 
 https://sourceforge.net/p/raspberry-gpio-python/wiki/Inputs/
 https://stackoverflow.com/questions/18157130/efficiency-of-infinite-loop-to-service-gpio
+
+Place the following line into `/etc/rc.local` to run the button handler automatically when Raspberry Pi boots.
+
+```
+/usr/bin/python /home/pi/rpizero_relay/button.py &
+```
