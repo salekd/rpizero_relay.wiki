@@ -94,7 +94,7 @@ The way to use Judy is the following:
 * see the result
 
 This assumes that your device has a sound output because Judy uses aplay to play the beep sound.
-However, Raspberry Pi Zero cannot play any sound directly. I solved this by connecting a buzzer to one of the GPIO pins and writing a simple python script to make a beep sound. This script is called in my local copy of Judy, see the modification in `judy.py` below.
+However, Raspberry Pi Zero cannot play any sound directly. I solved this by connecting a buzzer to one of the GPIO pins and writing a simple python script to make a beep sound through controlling the GPIO pin. This script is called in my local copy of Judy, see the modification in `judy.py` below.
 
 ```
 @@ -63,7 +63,8 @@ class VoiceOut(object):
@@ -105,6 +105,8 @@ However, Raspberry Pi Zero cannot play any sound directly. I solved this by conn
 +        #self.play(f)
 +        subprocess.call(['/usr/bin/python2.7', '/home/pi/rpizero_relay/beep.py'])
 ```
+
+In case you prefer quiet signals, an LED can be used connected instead. The scripts remains the same. 
 
 Make sure the local copy of Judy is known in `/etc/rc.local`
 
