@@ -42,9 +42,15 @@ echo "18" > /sys/class/gpio/unexport
 ***
 ### Controlling the relay switch with a button
 
-https://sourceforge.net/p/raspberry-gpio-python/wiki/Inputs/
-https://stackoverflow.com/questions/18157130/efficiency-of-infinite-loop-to-service-gpio
+The relay switch can be also controlled with a physical button. The wiring is shown below.
 
+![](https://github.com/salekd/rpizero_relay/blob/master/button.JPG)
+
+The button needs a handler code to trigger some action. The following links give useful information on this topic.
+* https://sourceforge.net/p/raspberry-gpio-python/wiki/Inputs/
+* https://stackoverflow.com/questions/18157130/efficiency-of-infinite-loop-to-service-gpio
+
+The handler code is in the `button.py` script in this repository.
 Place the following line into `/etc/rc.local` to run the button handler automatically when Raspberry Pi boots.
 
 ```
