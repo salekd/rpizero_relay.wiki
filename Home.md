@@ -9,11 +9,11 @@ For the latter option, an open source tool **Judy** is used. Judy respects priva
 The instructions to build this project are given in the following steps:
 1. Connect the relay switch to the Raspberry Pi Zero and test it using command line. Alternatively, a physical button can be added to control the relay switch.
 https://github.com/salekd/rpizero_relay/wiki/Relay-Switch
-2. Control the relay switch remotely through a Cayenne dashboard
+2. Control the relay switch remotely through a Cayenne dashboard.
 https://github.com/salekd/rpizero_relay/wiki/Cayenne
-3. Configure audio to recognise an external USB microphone
+3. Configure audio to recognise an external USB microphone.
 https://github.com/salekd/rpizero_relay/wiki/Audio
-4. Use speech recognition to turn on/off lights
+4. Use speech recognition to turn on/off lights.
 https://github.com/salekd/rpizero_relay/wiki/Speech-Recognition
 
 ![](https://github.com/salekd/rpizero_relay/blob/master/light_off.JPG) |
