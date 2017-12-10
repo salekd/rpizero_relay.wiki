@@ -42,7 +42,7 @@ echo "18" > /sys/class/gpio/unexport
 ***
 ### Controlling the relay switch with a button
 
-The relay switch can be also controlled with a physical button. The wiring is shown below.
+The relay switch can be also controlled with a physical button. To achieve this, connect pins 8 (GPIO 14) and 14 (GND) to a button. The wiring is shown below.
 
 ![](https://github.com/salekd/rpizero_relay/blob/master/button.JPG)
 
