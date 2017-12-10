@@ -106,7 +106,7 @@ However, Raspberry Pi Zero cannot play any sound directly. I solved this by conn
 +        subprocess.call(['/usr/bin/python2.7', '/home/pi/rpizero_relay/beep.py'])
 ```
 
-In case you prefer quiet signals, an LED can be used connected instead. The scripts remains the same. 
+In case you prefer quiet signals, an LED can be used connected instead. The python script remains the same. 
 
 Make sure the local copy of Judy is known in `/etc/rc.local`
 
