@@ -7,7 +7,7 @@ This project demonstrates how to use Raspberry Pi Zero with a relay switch for h
 For the latter option, an open source tool **Judy** is used. Judy respects privacy and performs the speech recognition directly on Raspberry Pi without a need of an internet connection, relying on a lightweight speech-to-text engine called **PocketSphinx**.
 
 The instructions to build this project are given in the following steps:
-1. Connect the relay switch to the Raspberry Pi Zero and test it using command line. Alternatively, a physical button can be added to control the relay switch.
+1. Connect the relay switch to the Raspberry Pi Zero and test it using command line. A physical button can be added as well to control the relay switch.
 https://github.com/salekd/rpizero_relay/wiki/Relay-Switch
 2. Control the relay switch remotely through a Cayenne dashboard.
 https://github.com/salekd/rpizero_relay/wiki/Cayenne
