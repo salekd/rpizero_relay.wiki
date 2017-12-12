@@ -47,9 +47,9 @@ The relay switch can be also controlled with a physical button. To achieve this,
 ![](https://github.com/salekd/rpizero_relay/blob/master/button.JPG)
 
 The button needs a handler code to trigger some action. The following links give useful information on this topic.
-* https://sourceforge.net/p/raspberry-gpio-python/wiki/Inputs/
-* https://www.raspberrypi.org/forums/viewtopic.php?t=134394
-* https://stackoverflow.com/questions/18157130/efficiency-of-infinite-loop-to-service-gpio
+* Overview of the GPIO input methods: https://sourceforge.net/p/raspberry-gpio-python/wiki/Inputs/
+* How to handle false hits (debouncing): https://www.raspberrypi.org/forums/viewtopic.php?t=134394
+* Why it is not a good idea to implement an infinite loop: https://stackoverflow.com/questions/18157130/efficiency-of-infinite-loop-to-service-gpio
 
 The handler code is in the `button.py` script in this repository.
 Place the following line into `/etc/rc.local` to run the button handler automatically when Raspberry Pi boots.
